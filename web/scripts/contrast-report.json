@@ -1,0 +1,1746 @@
+[
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "background",
+  "min": 4.5,
+  "r": "12.65",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "background",
+  "min": 4.5,
+  "r": "7.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "13.63",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "muted",
+  "min": 4.5,
+  "r": "12.65",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "card-foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "13.63",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "popover-foreground",
+  "b": "popover",
+  "min": 4.5,
+  "r": "13.63",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary-foreground",
+  "b": "primary",
+  "min": 4.5,
+  "r": "5.41",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "background",
+  "min": 4.5,
+  "r": "5.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "card",
+  "min": 4.5,
+  "r": "5.41",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "accent",
+  "min": 4.5,
+  "r": "4.54",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "secondary-foreground",
+  "b": "secondary",
+  "min": 4.5,
+  "r": "12.20",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "accent-foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "5.72",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "11.45",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "background",
+  "min": 4.5,
+  "r": "7.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "7.56",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "muted",
+  "min": 4.5,
+  "r": "7.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "6.35",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "secondary",
+  "min": 4.5,
+  "r": "6.77",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-foreground",
+  "b": "sky",
+  "min": 4.5,
+  "r": "9.58",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "warm-foreground",
+  "b": "warm",
+  "min": 4.5,
+  "r": "6.96",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "butter-foreground",
+  "b": "butter",
+  "min": 4.5,
+  "r": "7.56",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "destructive-foreground",
+  "b": "destructive",
+  "min": 4.5,
+  "r": "5.97",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "destructive",
+  "b": "card",
+  "min": 4.5,
+  "r": "5.97",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "success",
+  "b": "card",
+  "min": 4.5,
+  "r": "6.65",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "warning",
+  "b": "card",
+  "min": 4.5,
+  "r": "6.83",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "danger",
+  "b": "card",
+  "min": 4.5,
+  "r": "5.97",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "info",
+  "b": "card",
+  "min": 4.5,
+  "r": "6.81",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "success-soft-foreground",
+  "b": "success-soft",
+  "min": 4.5,
+  "r": "6.17",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "warning-soft-foreground",
+  "b": "warning-soft",
+  "min": 4.5,
+  "r": "5.82",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "danger-soft-foreground",
+  "b": "danger-soft",
+  "min": 4.5,
+  "r": "6.24",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "info-soft-foreground",
+  "b": "info-soft",
+  "min": 4.5,
+  "r": "5.72",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "ring",
+  "b": "background",
+  "min": 3,
+  "r": "5.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "ring",
+  "b": "card",
+  "min": 3,
+  "r": "5.41",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "ring",
+  "b": "muted",
+  "min": 3,
+  "r": "5.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "input",
+  "b": "card",
+  "min": 3,
+  "r": "3.96",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "input",
+  "b": "background",
+  "min": 3,
+  "r": "3.67",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "chart-1",
+  "b": "card",
+  "min": 3,
+  "r": "5.41",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "chart-2",
+  "b": "card",
+  "min": 3,
+  "r": "3.04",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "chart-3",
+  "b": "card",
+  "min": 3,
+  "r": "13.63",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "chart-4",
+  "b": "card",
+  "min": 3,
+  "r": "3.97",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "chart-5",
+  "b": "card",
+  "min": 3,
+  "r": "6.65",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "background",
+  "min": 4.5,
+  "r": "14.69",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "background",
+  "min": 4.5,
+  "r": "12.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "13.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "muted",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "card-foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "13.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "popover-foreground",
+  "b": "popover",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary-foreground",
+  "b": "primary",
+  "min": 4.5,
+  "r": "9.27",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "background",
+  "min": 4.5,
+  "r": "9.73",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "card",
+  "min": 4.5,
+  "r": "8.65",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "accent",
+  "min": 4.5,
+  "r": "6.12",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "secondary-foreground",
+  "b": "secondary",
+  "min": 4.5,
+  "r": "9.57",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "accent-foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "8.81",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "9.24",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "background",
+  "min": 4.5,
+  "r": "10.36",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "card",
+  "min": 4.5,
+  "r": "9.21",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "muted",
+  "min": 4.5,
+  "r": "8.60",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "accent",
+  "min": 4.5,
+  "r": "6.51",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "secondary",
+  "min": 4.5,
+  "r": "7.73",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-foreground",
+  "b": "sky",
+  "min": 4.5,
+  "r": "9.27",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "warm-foreground",
+  "b": "warm",
+  "min": 4.5,
+  "r": "6.35",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "butter-foreground",
+  "b": "butter",
+  "min": 4.5,
+  "r": "6.74",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "destructive-foreground",
+  "b": "destructive",
+  "min": 4.5,
+  "r": "9.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "destructive",
+  "b": "card",
+  "min": 4.5,
+  "r": "6.87",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "success",
+  "b": "card",
+  "min": 4.5,
+  "r": "8.52",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "warning",
+  "b": "card",
+  "min": 4.5,
+  "r": "9.91",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "danger",
+  "b": "card",
+  "min": 4.5,
+  "r": "8.21",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "info",
+  "b": "card",
+  "min": 4.5,
+  "r": "9.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "success-soft-foreground",
+  "b": "success-soft",
+  "min": 4.5,
+  "r": "7.15",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "warning-soft-foreground",
+  "b": "warning-soft",
+  "min": 4.5,
+  "r": "7.35",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "danger-soft-foreground",
+  "b": "danger-soft",
+  "min": 4.5,
+  "r": "6.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "info-soft-foreground",
+  "b": "info-soft",
+  "min": 4.5,
+  "r": "6.66",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "ring",
+  "b": "background",
+  "min": 3,
+  "r": "9.73",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "ring",
+  "b": "card",
+  "min": 3,
+  "r": "8.65",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "ring",
+  "b": "muted",
+  "min": 3,
+  "r": "8.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "input",
+  "b": "card",
+  "min": 3,
+  "r": "4.46",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "input",
+  "b": "background",
+  "min": 3,
+  "r": "5.02",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "chart-1",
+  "b": "card",
+  "min": 3,
+  "r": "8.65",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "chart-2",
+  "b": "card",
+  "min": 3,
+  "r": "4.93",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "chart-3",
+  "b": "card",
+  "min": 3,
+  "r": "13.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "chart-4",
+  "b": "card",
+  "min": 3,
+  "r": "7.96",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "chart-5",
+  "b": "card",
+  "min": 3,
+  "r": "8.52",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky morning stop 1",
+  "min": 4.5,
+  "r": "10.06",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky morning stop 1",
+  "min": 4.5,
+  "r": "5.58",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "13.38",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "7.42",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "5.31",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky morning stop 2",
+  "min": 4.5,
+  "r": "10.98",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky morning stop 2",
+  "min": 4.5,
+  "r": "6.09",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "13.45",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "7.46",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "5.34",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky morning stop 3",
+  "min": 4.5,
+  "r": "12.45",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky morning stop 3",
+  "min": 4.5,
+  "r": "6.90",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "13.53",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "7.50",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "5.37",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky morning stop 1",
+  "min": 4.5,
+  "r": "8.96",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky morning stop 1",
+  "min": 4.5,
+  "r": "7.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "8.59",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky morning stop 1",
+  "min": 4.5,
+  "r": "8.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky morning stop 2",
+  "min": 4.5,
+  "r": "7.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky morning stop 2",
+  "min": 4.5,
+  "r": "6.16",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "11.97",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "8.44",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky morning stop 2",
+  "min": 4.5,
+  "r": "7.93",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky morning stop 3",
+  "min": 4.5,
+  "r": "5.66",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky morning stop 3",
+  "min": 4.5,
+  "r": "4.94",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "11.80",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "8.32",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky morning stop 3",
+  "min": 4.5,
+  "r": "7.81",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero morning top",
+  "min": 4.5,
+  "r": "10.06",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero morning top",
+  "min": 4.5,
+  "r": "5.58",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero morning bottom",
+  "min": 4.5,
+  "r": "12.45",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero morning bottom",
+  "min": 4.5,
+  "r": "6.90",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky day stop 1",
+  "min": 4.5,
+  "r": "9.58",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky day stop 1",
+  "min": 4.5,
+  "r": "5.31",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "13.37",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "7.41",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "5.31",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky day stop 2",
+  "min": 4.5,
+  "r": "11.14",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky day stop 2",
+  "min": 4.5,
+  "r": "6.18",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "13.47",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "7.47",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "5.35",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky day stop 3",
+  "min": 4.5,
+  "r": "12.65",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky day stop 3",
+  "min": 4.5,
+  "r": "7.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "13.61",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "7.54",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "5.40",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky day stop 1",
+  "min": 4.5,
+  "r": "8.96",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky day stop 1",
+  "min": 4.5,
+  "r": "7.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "8.59",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky day stop 1",
+  "min": 4.5,
+  "r": "8.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky day stop 2",
+  "min": 4.5,
+  "r": "7.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky day stop 2",
+  "min": 4.5,
+  "r": "6.16",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "11.97",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "8.44",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky day stop 2",
+  "min": 4.5,
+  "r": "7.93",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky day stop 3",
+  "min": 4.5,
+  "r": "5.66",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky day stop 3",
+  "min": 4.5,
+  "r": "4.94",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "11.80",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "8.32",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky day stop 3",
+  "min": 4.5,
+  "r": "7.81",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero day top",
+  "min": 4.5,
+  "r": "9.58",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero day top",
+  "min": 4.5,
+  "r": "5.31",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero day bottom",
+  "min": 4.5,
+  "r": "12.65",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero day bottom",
+  "min": 4.5,
+  "r": "7.02",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky evening stop 1",
+  "min": 4.5,
+  "r": "8.43",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky evening stop 1",
+  "min": 4.5,
+  "r": "4.68",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "13.28",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "7.36",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "5.27",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky evening stop 2",
+  "min": 4.5,
+  "r": "9.82",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky evening stop 2",
+  "min": 4.5,
+  "r": "5.44",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "13.33",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "7.39",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "5.29",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky evening stop 3",
+  "min": 4.5,
+  "r": "11.44",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky evening stop 3",
+  "min": 4.5,
+  "r": "6.34",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "13.52",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "7.50",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "5.37",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky evening stop 1",
+  "min": 4.5,
+  "r": "8.96",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky evening stop 1",
+  "min": 4.5,
+  "r": "7.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "8.59",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky evening stop 1",
+  "min": 4.5,
+  "r": "8.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky evening stop 2",
+  "min": 4.5,
+  "r": "7.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky evening stop 2",
+  "min": 4.5,
+  "r": "6.16",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "11.97",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "8.44",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky evening stop 2",
+  "min": 4.5,
+  "r": "7.93",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky evening stop 3",
+  "min": 4.5,
+  "r": "5.66",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky evening stop 3",
+  "min": 4.5,
+  "r": "4.94",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "11.80",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "8.32",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky evening stop 3",
+  "min": 4.5,
+  "r": "7.81",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero evening top",
+  "min": 4.5,
+  "r": "8.43",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero evening top",
+  "min": 4.5,
+  "r": "4.68",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero evening bottom",
+  "min": 4.5,
+  "r": "11.44",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero evening bottom",
+  "min": 4.5,
+  "r": "6.34",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky night stop 1",
+  "min": 4.5,
+  "r": "8.70",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky night stop 1",
+  "min": 4.5,
+  "r": "4.82",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "13.28",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "7.36",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "5.27",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky night stop 2",
+  "min": 4.5,
+  "r": "10.03",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky night stop 2",
+  "min": 4.5,
+  "r": "5.56",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "13.38",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "7.42",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "5.31",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "sky night stop 3",
+  "min": 4.5,
+  "r": "11.78",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "sky-text",
+  "b": "sky night stop 3",
+  "min": 4.5,
+  "r": "6.53",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "foreground",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "13.52",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "7.50",
+  "ok": true
+ },
+ {
+  "mode": "light",
+  "f": "primary",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "5.37",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky night stop 1",
+  "min": 4.5,
+  "r": "8.96",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky night stop 1",
+  "min": 4.5,
+  "r": "7.82",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "12.19",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "8.59",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky night stop 1",
+  "min": 4.5,
+  "r": "8.08",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky night stop 2",
+  "min": 4.5,
+  "r": "7.06",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky night stop 2",
+  "min": 4.5,
+  "r": "6.16",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "11.97",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "8.44",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky night stop 2",
+  "min": 4.5,
+  "r": "7.93",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "sky night stop 3",
+  "min": 4.5,
+  "r": "5.66",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "sky-text",
+  "b": "sky night stop 3",
+  "min": 4.5,
+  "r": "4.94",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "foreground",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "11.80",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "muted-foreground",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "8.32",
+  "ok": true
+ },
+ {
+  "mode": "dark",
+  "f": "primary",
+  "b": "tile on sky night stop 3",
+  "min": 4.5,
+  "r": "7.81",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero night top",
+  "min": 4.5,
+  "r": "8.96",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero night top",
+  "min": 4.5,
+  "r": "7.82",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero text",
+  "b": "hero night bottom",
+  "min": 4.5,
+  "r": "5.66",
+  "ok": true
+ },
+ {
+  "mode": "both",
+  "f": "hero secondary",
+  "b": "hero night bottom",
+  "min": 4.5,
+  "r": "4.94",
+  "ok": true
+ }
+]

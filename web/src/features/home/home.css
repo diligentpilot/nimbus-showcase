@@ -1,0 +1,93 @@
+/* Nimbus Home: arrival and conversation mode (docs/design/v2/home-welcome.html, rounds 4 to 6). Fixed px, no vw type. Tokens only. */
+.hm { position: relative; left: 0; top: 0; height: calc(100dvh - 86px); display: flex; flex-direction: column; justify-content: center; }
+.shell-col:has(.test-banner) .hm { height: calc(100dvh - 136px); }
+@media (max-width: 860px) {
+  .hm { height: calc(100dvh - 150px); }
+  .shell-col:has(.test-banner) .hm { height: calc(100dvh - 200px); }
+}
+
+/* Header: Nimbus, the one-line status (chat) and the greeting block (arrival) share one pill-shaped element. */
+.hm-hdr { position: relative; z-index: 2; flex: none; display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 10px; align-self: center; max-width: 640px; padding: 0; border: 1px solid transparent; border-radius: 999px; background: transparent; text-align: center; transition: padding 0.4s, background-color 0.4s, border-color 0.4s, box-shadow 0.4s, margin 0.4s; }
+.hm-hdr .nimbus { width: 104px; transition: width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.hm-gb { flex: 0 0 100%; max-height: 240px; overflow: hidden; display: flex; flex-direction: column; align-items: center; transition: max-height 0.45s ease, opacity 0.25s ease; }
+.hm-gb h1 { margin: 2px 0 6px; font-size: 28px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; }
+.hm-gb p { margin: 0 auto 18px; font-size: 14px; max-width: 440px; line-height: 1.5; color: var(--muted-foreground); }
+.hm-w { display: inline-block; opacity: 0; transform: translateY(0.4em); animation: wrd 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; animation-delay: calc(var(--i) * 0.09s + 0.2s); }
+.hm-live { display: inline-flex; align-items: center; gap: 8px; margin: -6px auto 18px; padding: 5px 12px; border-radius: 999px; background: var(--tile); border: 1px solid var(--border); font-size: 13px; color: var(--muted-foreground); }
+.hm-live i { width: 8px; height: 8px; border-radius: 50%; background: #7bcb97; animation: livepulse 2.4s ease-in-out infinite; }
+.hm-cstat { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; font-size: 13px; display: flex; gap: 8px; align-items: baseline; transition: max-width 0.4s, opacity 0.4s 0.1s; }
+.hm-cstat b { font-size: 14px; font-weight: 600; }
+.hm-cstat span { color: var(--muted-foreground); }
+
+.hm[data-mode='chat'] .hm-hdr { padding: 5px 16px 5px 8px; background: var(--tile); border-color: var(--border); box-shadow: var(--tile-shadow); margin: 2px 0 0; }
+.hm[data-mode='chat'] .hm-hdr .nimbus { width: 34px; }
+.hm[data-mode='chat'] .hm-gb { flex-basis: 0; max-height: 0; opacity: 0; }
+.hm[data-mode='chat'] .hm-cstat { max-width: 560px; opacity: 1; }
+.hm-cstat span { overflow: hidden; text-overflow: ellipsis; }
+
+/* Thread: settles at 660px, the viewport inside HomeMessages scrolls. */
+.hm-feed { position: relative; z-index: 1; flex: 0 1 0; min-height: 0; transition: flex-grow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.hm[data-mode='chat'] .hm-feed { flex-grow: 1; }
+.home-feed { height: 100%; overflow-y: auto; padding: 14px 16px; scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.home-in { max-width: 660px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+.home-in > * > article > * + * { margin-top: 8px; }
+
+/* Dock: composer and chips. */
+.hm-dock { position: relative; z-index: 2; flex: none; width: 100%; max-width: 432px; margin: 0 auto; padding: 0 16px; transition: max-width 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.hm[data-mode='chat'] .hm-dock { max-width: 692px; padding: 6px 16px 4px; }
+.hm-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0 0; }
+.hm[data-mode='chat'] .hm-chips { justify-content: flex-start; margin: 0 0 8px; }
+.hm-chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--tile); color: var(--foreground); font-size: 13px; transition: background-color 0.15s, border-color 0.15s, transform 0.15s; }
+.hm-chip:hover { background: var(--accent); border-color: var(--primary); transform: translateY(-1px); }
+.hm-chip .pip { width: 8px; height: 8px; border-radius: 50%; background: #ffb27a; }
+.hm-composer { display: flex; align-items: center; gap: 8px; background: var(--tile); border: 1px solid var(--border); border-radius: 14px; padding: 4px 4px 4px 14px; box-shadow: var(--tile-shadow); transition: box-shadow 0.2s; }
+.hm-composer:focus-within { box-shadow: 0 0 0 3px var(--accent), var(--tile-shadow); }
+.hm-composer input { flex: 1; min-width: 0; border: 0; background: transparent; outline: 0; font-size: 14px; height: 34px; color: var(--foreground); text-overflow: ellipsis; }
+.hm-composer input::placeholder { color: var(--muted-foreground); }
+.hm-send { width: 34px; height: 34px; border-radius: 10px; border: 0; background: var(--primary); color: var(--primary-foreground); display: grid; place-items: center; flex: none; }
+.hm-send:disabled { opacity: 0.5; cursor: default; }
+.hm-send svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Roomier arrival (desktop); chat mode keeps the compact sizes above. */
+@media (min-width: 861px) {
+  .hm[data-mode='arrive'] .hm-hdr { max-width: 760px; }
+  .hm[data-mode='arrive'] .hm-hdr .nimbus { width: 168px; }
+  .hm[data-mode='arrive'] .hm-gb h1 { font-size: 40px; margin: 6px 0 10px; }
+  .hm[data-mode='arrive'] .hm-gb p { font-size: 17px; margin: 0 auto 26px; max-width: 560px; }
+  .hm[data-mode='arrive'] .hm-dock { max-width: 680px; }
+  .hm[data-mode='arrive'] .hm-composer { border-radius: 18px; padding: 6px 6px 6px 20px; }
+  .hm[data-mode='arrive'] .hm-composer input { font-size: 16px; height: 46px; }
+  .hm[data-mode='arrive'] .hm-send { width: 44px; height: 44px; border-radius: 13px; }
+  .hm[data-mode='arrive'] .hm-send svg { width: 20px; height: 20px; }
+  .hm[data-mode='arrive'] .hm-chips { gap: 10px; margin: 16px 0 0; }
+  .hm[data-mode='arrive'] .hm-chip { font-size: 14px; padding: 9px 16px; }
+}
+/* Centre the arrival block on the WHOLE screen: the sidebar tile is 224px plus a 16px gap, so shift by half. Only where the 680px
+   composer still clears the sidebar tile (1200px and wider); below that it centres in the content area. Chat keeps its reading column. */
+@media (min-width: 1200px) {
+  .hm { transition: left 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), top 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .hm[data-mode='arrive'] { left: -120px; top: -36px; }
+}
+@media (min-width: 861px) and (max-width: 1199px) { .hm[data-mode='arrive'] { top: -36px; } }
+@media (max-width: 860px) {
+  .hm-hdr .nimbus { width: 96px; }
+  .hm[data-mode='chat'] .hm-hdr .nimbus { width: 32px; }
+  .hm-dock { padding: 0 4px; }
+  .hm[data-mode='chat'] .hm-dock { padding: 6px 4px 4px; }
+  .home-feed { padding: 12px 4px; }
+  .hm-composer input { font-size: 16px; }
+}
+
+.hm-daysum { width: 100%; padding: 8px 12px; border-radius: 12px; background: var(--tile); border: 1px solid var(--border); font-size: 13px; color: var(--muted-foreground); }
+.hm-daysum summary { cursor: pointer; list-style: none; }
+.hm-daysum summary::-webkit-details-marker { display: none; }
+.hm-daysum p { margin: 8px 0 2px; color: var(--foreground); line-height: 1.5; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hm, .hm-hdr, .hm-hdr .nimbus, .hm-gb, .hm-feed, .hm-dock, .hm-cstat { transition: none !important; }
+  .hm-w { opacity: 1; transform: none; animation: none; }
+  .hm-live i { animation: none; }
+}
+
+/* First run: one question, three big options. */
+.hm[data-fresh='true'] .hm-chip { padding: 12px 20px; font-size: 15px; font-weight: 600; }

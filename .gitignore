@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+data
+.env.production
+.env.admin
+.env*.bak-*
+
+# added 2026-11-26
+retell_customers.csv
+reports/
+data-demo.log
+data-demo.pid
+*.tgz
+.DS_Store

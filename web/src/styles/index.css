@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist-mono/index.css';
+@import './tokens.css';
+
+@custom-variant dark (&:is(.dark *):not(:is(.light *)));
+
+@theme inline {
+  --font-sans: ui-rounded, 'SF Pro Rounded', 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-sky: var(--sky);
+  --color-sky-foreground: var(--sky-foreground);
+  --color-sky-text: var(--sky-text);
+  --color-warm: var(--warm);
+  --color-warm-foreground: var(--warm-foreground);
+  --color-butter: var(--butter);
+  --color-butter-foreground: var(--butter-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-soft-foreground: var(--success-soft-foreground);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-soft-foreground: var(--warning-soft-foreground);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-soft-foreground: var(--danger-soft-foreground);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-soft-foreground: var(--info-soft-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --shadow-card: 0 1px 2px rgb(50 90 130 / 0.06), 0 4px 14px rgb(50 90 130 / 0.08);
+  --shadow-pop: 0 12px 32px rgb(60 110 150 / 0.15);
+  --animate-glow: glow 2.4s ease-in-out infinite;
+  --animate-fade-in: fade-in 160ms ease-out;
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+  html.dark { color-scheme: dark; }
+  body { @apply bg-background text-foreground font-sans text-[14px] font-medium leading-normal antialiased; }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; border-radius: 10px; }
+  ::selection { background: color-mix(in srgb, var(--sky) 35%, transparent); }
+  button, [role='button'] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  /* Floating tile: the one surface of the app. Everything (nav, title, search, tables, cards, drawers) is a tile on the sky. */
+  .tile { background: var(--tile); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--tile-shadow); color: var(--foreground); }
+  /* Interactive tile or row: hover lifts, tints with the sky and draws a hairline accent border; aria-current/selected keeps it. */
+  .tile-hover { border: 1px solid transparent; transition: background-color .15s, border-color .15s, transform .15s; }
+  .tile-hover:hover { background: var(--accent); border-color: color-mix(in srgb, var(--primary) 30%, transparent); }
+  .tile-hover[aria-current='page'], .tile-hover[data-selected='true'] { background: var(--accent); border-color: var(--primary); }
+  .tile.tile-lift { transition: border-color .15s, transform .15s, background-color .15s; }
+  .tile.tile-lift:hover { transform: translateY(-1px); border-color: var(--primary); }
+  @media (prefers-reduced-motion: reduce) { .tile-hover, .tile.tile-lift { transition: none; } .tile.tile-lift:hover { transform: none; } }
+}
+
+@layer utilities {
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+  .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+  .pt-safe { padding-top: env(safe-area-inset-top); }
+}
+
+/* Nimbus character (docs/design/v2): moods idle / happy / think / sleep, speaking rings, gaze via --ex / --ey on <html>. */
+.nimbus { display: block; overflow: visible; height: auto; filter: drop-shadow(0 2px 0 rgb(110 165 205 / 0.45)) drop-shadow(0 12px 14px rgb(60 110 150 / 0.18)); }
+.nimbus .float { animation: bob 5s ease-in-out infinite; }
+.nimbus .look { transform: translate(calc(var(--ex, 0) * 1px), calc(var(--ey, 0) * 1px)); transition: transform 0.25s; }
+.nimbus .eyes-happy, .nimbus .eyes-sleep, .nimbus .m-happy, .nimbus .m-think, .nimbus .zz { display: none; }
+.nimbus .eyes-open ellipse:first-child, .nimbus .eyes-open ellipse:nth-child(3) { transform-box: fill-box; transform-origin: center; animation: blink 5.5s infinite; }
+.nimbus[data-mood='happy'] .eyes-open, .nimbus[data-mood='happy'] .m-smile { display: none; }
+.nimbus[data-mood='happy'] .eyes-happy, .nimbus[data-mood='happy'] .m-happy { display: inline; }
+.nimbus[data-mood='think'] .m-smile { display: none; }
+.nimbus[data-mood='think'] .m-think { display: inline; }
+.nimbus[data-mood='think'] .eyes-open { transform: translate(4px, -4px); }
+.nimbus[data-mood='think'] .float { animation-duration: 1.6s; }
+.nimbus[data-mood='sleep'] .eyes-open { display: none; }
+.nimbus[data-mood='sleep'] .eyes-sleep, .nimbus[data-mood='sleep'] .zz { display: inline; }
+.nimbus[data-mood='sleep'] .float { animation-duration: 8s; }
+.nimbus .ring { fill: none; stroke: #fff; stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.nimbus[data-speaking='true'] .ring { animation: ring 2.4s ease-out infinite; }
+.nimbus[data-speaking='true'] .ring.r2 { animation-delay: 1.2s; }
+.nimbus .zz { font-size: 18px; fill: var(--muted-foreground); font-weight: 700; }
+
+/* Markdown inside chat bubbles */
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p { margin: 0.5em 0; }
+.md ul, .md ol { margin: 0.5em 0; padding-left: 1.25em; }
+.md ul { list-style: disc; } .md ol { list-style: decimal; }
+.md li { margin: 0.15em 0; }
+.md a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.md code { font-family: var(--font-mono); font-size: 0.875em; background: var(--muted); padding: 0.1em 0.35em; border-radius: 6px; }
+.md pre { background: var(--muted); padding: 0.75em 1em; border-radius: var(--radius); overflow-x: auto; margin: 0.6em 0; }
+.md pre code { background: none; padding: 0; }
+.md table { width: 100%; border-collapse: collapse; margin: 0.6em 0; font-size: 0.93em; }
+.md th, .md td { border-bottom: 1px solid var(--border); padding: 0.4em 0.6em; text-align: left; }
+.md th { color: var(--muted-foreground); font-weight: 500; }
+.md blockquote { border-left: 3px solid var(--sky); padding-left: 0.8em; color: var(--muted-foreground); margin: 0.6em 0; }
+.md h1, .md h2, .md h3 { font-weight: 600; margin: 0.8em 0 0.3em; line-height: 1.3; }
+.md h1 { font-size: 1.2em; } .md h2 { font-size: 1.1em; } .md h3 { font-size: 1em; }
+
+
+
+/* Keyframes live at top level so Tailwind never tree-shakes them. */
+@keyframes bob { 50% { transform: translateY(-5px); } }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+@keyframes ring { 0% { opacity: 0.8; transform: scale(0.8); } 100% { opacity: 0; transform: scale(1.35); } }
+@keyframes wrd { to { opacity: 1; transform: none; } }
+@keyframes livepulse { 0%, 100% { box-shadow: 0 0 0 0 rgb(123 203 151 / 0.5); } 50% { box-shadow: 0 0 0 5px rgb(123 203 151 / 0); } }
+@keyframes tp { 50% { transform: translateY(-5px); opacity: 0.4; } }
+@keyframes nudge { 50% { box-shadow: 0 0 0 8px var(--accent); } }
+@keyframes glow {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--sky) 55%, transparent); }
+    50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--sky) 0%, transparent), 0 0 14px 1px color-mix(in srgb, var(--sky) 45%, transparent); }
+  }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes sky-drift { from { transform: translateX(0); } to { transform: translateX(var(--rm, 10vw)); } }
+@keyframes drift { from { transform: translateX(-24px); } to { transform: translateX(40px); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); filter: blur(4px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes cloud-in { from { opacity: 0; transform: translateX(var(--from, -60px)); } to { opacity: var(--op, 0.9); transform: none; } }

@@ -1,0 +1,61 @@
+{
+  "name": "gtm-agents",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:isolation": "vitest run test/isolation.test.ts",
+    "db:check": "tsx src/cli/db-check.ts",
+    "secrets:gen": "tsx src/cli/gen-secrets.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "test:evals": "vitest run test/assistant/evals.test.ts",
+    "dev": "tsx --env-file=.env src/server.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && cp src/schema.sql dist/schema.sql && mkdir -p dist/migrations && cp src/migrations/*.sql dist/migrations/ && cp -r ui dist/ui && npm run build:web && cp -r web/dist dist/web",
+    "build:web": "cd web && (test -d node_modules || npm ci) && VITE_API_MODE=real npm run build",
+    "start": "node dist/server.js",
+    "incidents": "tsx src/cli/incidents.ts",
+    "voice": "tsx src/cli/voice.ts",
+    "test:bar": "vitest run test/assistant/bar.test.ts",
+    "eval:live": "tsx src/assistant/evals/live.ts",
+    "eval:replies": "tsx --env-file=.env scripts/eval-replies.ts",
+    "canary": "tsx src/cli/canary.ts",
+    "canary:setup": "tsx src/cli/canary.ts setup",
+    "stale:report": "tsx src/cli/stale-report.ts",
+    "traces:report": "tsx src/cli/traces-report.ts",
+    "credits:grant": "tsx src/cli/credits.ts grant",
+    "credits:adjust": "tsx src/cli/credits.ts adjust",
+    "credits:payer": "tsx src/cli/credits.ts payer",
+    "credits:report": "tsx src/cli/credits.ts report",
+    "credits:reconcile": "tsx src/cli/credits.ts reconcile"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "4.0.127",
+    "@ai-sdk/google-vertex": "5.0.147",
+    "@electric-sql/pglite": "^0.5.13",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "ai": "7.0.182",
+    "google-auth-library": "^11.3.2",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.2",
+    "nodemailer": "^10.6.3",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite-socket": "^0.2.17",
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "@types/qrcode": "^1.5.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
